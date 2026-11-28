@@ -47,9 +47,14 @@ dns:
     '*.google.cn': google.com
 
   nameserver-policy:
+    "+.youtube.com":
+      - 8.8.8.8
+      - https://dns.google/dns-query
     "+.google.com":
+      - 8.8.8.8
       - https://dns.google/dns-query
     "+.googleapis.com":
+      - 8.8.8.8
       - https://dns.google/dns-query
     "geosite:cn,private":
       - 223.5.5.5
