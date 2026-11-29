@@ -125,7 +125,7 @@ proxy-providers:
       enable: false
       interval: 3600
       timeout: 5000
-      url: http://www.gstatic.com/generate_204
+      url: https://www.gstatic.com/generate_204
   ShaoyouVIPx2-Git:
     type: http
     url: https://s.imgki.com/FavDsTK
@@ -134,7 +134,7 @@ proxy-providers:
       enable: false
       interval: 3605
       timeout: 5000
-      url: http://www.gstatic.com/generate_204
+      url: https://www.gstatic.com/generate_204
   Anaer-Git:
     type: http
     url: https://s.imgki.com/2LobkRg
@@ -152,7 +152,7 @@ proxy-providers:
       enable: false
       interval: 3615
       timeout: 5000
-      url: http://www.gstatic.com/generate_204
+      url: https://www.gstatic.com/generate_204
   ssrsub-Git:
     type: http
     url: https://s.imgki.com/O6tvOB9
@@ -161,7 +161,7 @@ proxy-providers:
       enable: false
       interval: 3625
       timeout: 5000
-      url: http://www.gstatic.com/generate_204
+      url: https://www.gstatic.com/generate_204
   own-Git:
     type: http
     url: https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/test/own
