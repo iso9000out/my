@@ -1,16 +1,30 @@
 #!/bin/sh
 
-# 智能识别存储根目录
-if [ -d "/opt/storage" ]; then
-    STORAGE_DIR="/opt/storage"
-elif [ -d "/etc/storage" ]; then
-    STORAGE_DIR="/etc/storage"
-else
-    echo "错误：未找到有效的存储目录！"
+TARGETS=""
+
+# 检查 /etc/storage 是否存在且可写
+if [ -d "/etc/storage" ] && [ -w "/etc/storage" ]; then
+    TARGETS="$TARGETS /etc/storage"
+fi
+
+# 检查 /opt/storage 是否存在且可写
+if [ -d "/opt/storage" ] && [ -w "/opt/storage" ]; then
+    TARGETS="$TARGETS /opt/storage"
+fi
+
+# 去掉前导空格
+TARGETS=$(echo "$TARGETS" | sed 's/^ *//')
+
+if [ -z "$TARGETS" ]; then
+    echo "错误：未找到有效的可写存储目录（/etc/storage 或 /opt/storage）！"
     exit 1
 fi
 
-echo "当前检测到的存储路径为: $STORAGE_DIR"
+for STORAGE_DIR in $TARGETS; do
+    echo "=========================================="
+    echo "正在更新存储路径: $STORAGE_DIR"
+    echo "=========================================="
+
 
 /opt/bin/curl -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/app20.sh" -o "$STORAGE_DIR/app_20.sh"
 
@@ -25,7 +39,7 @@ echo "当前检测到的存储路径为: $STORAGE_DIR"
 /opt/bin/curl -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/croncctv" -o "$STORAGE_DIR/cron/crontabs/cctv"
 # 以上这条48小时后下发完成后删除
 
-
+done
 /sbin/mtd_storage.sh save
 
 
