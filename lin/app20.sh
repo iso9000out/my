@@ -55,6 +55,10 @@ dns:
       - https://dns.google/dns-query
     "+.gvt1.com":
       - https://dns.google/dns-query
+    "+.gvt2.com":
+      - https://dns.google/dns-query
+    "+.gvt3.com":
+      - https://dns.google/dns-query
     "+.ytimg.com":
       - https://dns.google/dns-query
     "+.googleapis.com":
