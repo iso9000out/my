@@ -1,3 +1,26 @@
 proxies:
 
-# My CF x3
+# My US
+
+  - {name: "🇺🇸 美利坚 03", server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true, tfo: false}
+  - {name: "🇺🇸 美利坚 22", server: www.shopify.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true, tfo: false}
+  - {name: "🇺🇸 美利坚 25", server: www.shopify.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true, tfo: false}
+  - {name: "🇺🇸 美利坚 28", server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true, tfo: false}
+  - {name: "🇺🇸 美利坚 40", server: 69.55.49.177, port: 38182, type: socks5, skip-cert-verify: true, tfo: false}
+  - {name: "🇺🇸 美利坚 41", server: 66.253.2.69, port: 62000, type: socks5, username: u_rb1dba2, password: l1tlrdx52v, skip-cert-verify: true, tfo: false}
+  - {name: "🇺🇸 美利坚 47", server: 23.230.200.250, port: 62000, type: socks5, username: kingstar123, password: kingstar123++, skip-cert-verify: true, tfo: false}
+  - {name: "🇺🇸 美利坚 57", server: 216.132.114.27, port: 62000, type: socks5, username: JzufiJ62, password: 75bPoRcB, skip-cert-verify: true, tfo: false}
+  - {name: "🇺🇸 美利坚 65", server: 137.175.82.41, port: 20022, type: hysteria, up: 11 Mbps, up-speed: 11, down: 55 Mbps, down-speed: 55, auth-str: dongtaiwang.com, auth: ZG9uZ3RhaXdhbmcuY29t, sni: bing.com, skip-cert-verify: true, alpn: [h3], tfo: false}
+  - {name: "🇺🇸 美利坚 74", server: sdf65h46wr.df6h451rh.xin, port: 443, type: anytls, password: 0324fbc29561, sni: sdf65h46wr.df6h451rh.xin, skip-cert-verify: true, tfo: false}
+  - {name: "🇺🇸 美利坚 77", server: 23.230.200.176, port: 62000, type: socks5, username: u1f0cijj, password: ppyefe3k, skip-cert-verify: true, tfo: false}
+  - {name: "🇺🇸 美利坚 78", server: 209.50.255.91, port: 1080, type: socks5, skip-cert-verify: true, tfo: false}
+  - {name: "🇺🇸 美利坚 86", server: 104.168.249.36, port: 1080, type: socks5, username: test123, password: test123, skip-cert-verify: true, tfo: false}
+  - {name: "🇺🇸 美利坚 88", server: 137.175.82.43, port: 20022, type: hysteria, up: 20 Mbps, up-speed: 20, down: 20 Mbps, down-speed: 20, auth-str: dongtaiwang.com, auth: ZG9uZ3RhaXdhbmcuY29t, sni: bing.com, skip-cert-verify: true, alpn: [h3], tfo: false}
+  - {name: "🇺🇸 美利坚 95", server: 137.175.82.42, port: 20022, type: hysteria, up: 20 Mbps, up-speed: 20, down: 20 Mbps, down-speed: 20, auth-str: dongtaiwang.com, auth: ZG9uZ3RhaXdhbmcuY29t, sni: bing.com, skip-cert-verify: true, alpn: [h3], tfo: false}
+  - {name: "🇺🇸 美利坚 96", server: 137.175.82.44, port: 20022, type: hysteria, up: 11 Mbps, up-speed: 11, down: 55 Mbps, down-speed: 55, auth-str: dongtaiwang.com, auth: ZG9uZ3RhaXdhbmcuY29t, sni: bing.com, skip-cert-verify: true, alpn: [h3], tfo: false}
+  - {name: "🇺🇸 美利坚 97", server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}, udp: true, tfo: false}
+  - {name: "🇺🇸 美利坚 98", server: 107.172.18.132, port: 52080, type: vmess, uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/3x]}, udp: true, tfo: false}
+  - {name: "🇺🇸 美利坚 110", server: 172.245.106.236, port: 52080, type: vmess, uuid: 069b590d-895b-4707-bf71-7c204c3f6e77, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}, udp: true, tfo: false}
+
+
+
