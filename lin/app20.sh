@@ -166,15 +166,24 @@ proxy-providers:
       interval: 3625
       timeout: 5000
       url: http://www.gstatic.com/generate_204
-#停用优先恢复  own-Git:
-#    type: http
-#    url: https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/test/own
-#    interval: 172800
-#    health-check:
-#      enable: false
-#      interval: 3630
-#      timeout: 5000
-#      url: http://www.gstatic.com/generate_204
+  own-Git:
+    type: http
+    url: https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/test/own
+    interval: 172800
+    health-check:
+      enable: false
+      interval: 3630
+      timeout: 5000
+      url: http://www.gstatic.com/generate_204
+  own-Neo:
+    type: http
+    url: https://iso9000out.neocities.org/lin/own
+    interval: 342800
+    health-check:
+      enable: false
+      interval: 3635
+      timeout: 5000
+      url: http://www.gstatic.com/generate_204
   MyClaudeX3:
     type: http
     url: https://v1.mk/ACrtiMR
