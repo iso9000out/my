@@ -30,7 +30,7 @@
   "config/speedtest-timeout": "5000",
   "config/two-columns": "false",
   "config/icon-margin-right": "4",
-  "config/speedtest-url": "https://www.gstatic.com/generate_204",
+  "config/speedtest-url": "http://www.gstatic.com/generate_204",
   "config/auto-ip-check": "true",
   "config/theme": "business",
   "config/table-sorting": "[{\"id\":\"connectTime\",\"desc\":false}]",
