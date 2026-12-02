@@ -186,7 +186,8 @@ proxy-providers:
       url: http://www.gstatic.com/generate_204
   MyClaudeX3:
     type: http
-    url: https://v1.mk/ACrtiMR
+    #url: https://v1.mk/ACrtiMR
+    url: https://v1.mk/JuY0UJB
     interval: 172000
     health-check:
       enable: false
