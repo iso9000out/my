@@ -460,8 +460,8 @@ proxy-groups:
   - name: 自动选优
     type: url-test
     url: http://www.gstatic.com/generate_204
-    interval: 1200
-    timeout: 5000
+    interval: 600
+    timeout: 3000
     tolerance: 200
     max-failed-times: 3
     lazy: true
@@ -478,8 +478,8 @@ proxy-groups:
     #expected-status: 200/401/405
     #url: https://chatgpt.com
     #expected-status: 200
-    interval: 1320
-    timeout: 5000
+    interval: 660
+    timeout: 3000
     tolerance: 100
     max-failed-times: 3
     lazy: true
