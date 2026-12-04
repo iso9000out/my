@@ -461,7 +461,7 @@ proxy-groups:
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 600
-    timeout: 3000
+    timeout: 6000
     tolerance: 200
     max-failed-times: 3
     lazy: true
@@ -479,7 +479,7 @@ proxy-groups:
     #url: https://chatgpt.com
     #expected-status: 200
     interval: 660
-    timeout: 3000
+    timeout: 6000
     tolerance: 100
     max-failed-times: 3
     lazy: true
