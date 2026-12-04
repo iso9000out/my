@@ -161,11 +161,12 @@ proxy-providers:
     type: http
     url: https://s.imgki.com/O6tvOB9
     interval: 86428
+    exclude-filter: (?i)\[ss|socks|trojan|vmess
     health-check:
       enable: false
       interval: 3625
       timeout: 5000
-      url: http://www.gstatic.com/generate_204
+      url: https://www.gstatic.com/generate_204
   own-Git:
     type: http
     url: https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/test/own
