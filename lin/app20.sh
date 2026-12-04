@@ -175,7 +175,7 @@ proxy-providers:
       enable: false
       interval: 3630
       timeout: 5000
-      url: http://www.gstatic.com/generate_204
+      url: https://www.gstatic.com/generate_204
   own-Neo:
     type: http
     url: https://iso9000out.neocities.org/lin/own
@@ -184,7 +184,7 @@ proxy-providers:
       enable: false
       interval: 3635
       timeout: 5000
-      url: http://www.gstatic.com/generate_204
+      url: https://www.gstatic.com/generate_204
   MyClaudeX3:
     type: http
     #url: https://v1.mk/ACrtiMR
@@ -194,7 +194,7 @@ proxy-providers:
       enable: false
       interval: 3500
       timeout: 5000
-      url: http://www.gstatic.com/generate_204
+      url: https://www.gstatic.com/generate_204
 #救火再开启  Vanic24-9PB-Git:
 #    type: http
 #    url: https://s.imgki.com/BgsOOzm
