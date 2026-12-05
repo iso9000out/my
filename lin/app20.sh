@@ -190,6 +190,7 @@ proxy-providers:
     #url: https://v1.mk/ACrtiMR
     url: https://v1.mk/JuY0UJB
     interval: 172000
+    exclude-filter: (?i)域名-0[13579]|域名-1[13579]|域名-2[13579]|域名-3[13579]|域名-4[13579]|移动-0[13579]|电信-0[13579]|联通-0[13579]
     health-check:
       enable: false
       interval: 3500
