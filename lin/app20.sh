@@ -161,7 +161,7 @@ proxy-providers:
     type: http
     url: https://s.imgki.com/O6tvOB9
     interval: 86428
-    exclude-filter: (?i)\[ss|socks|trojan|vmess|英国|加拿大|意大利|阿尔|牙|克|瑞|爱|利|希腊|卢森堡
+    exclude-filter: (?i)\[ss|socks|trojan|vmess|英国|加拿大|意大利|阿尔|牙|克|瑞|爱|利|希腊|卢森堡|越|韩|印
     health-check:
       enable: false
       interval: 3625
@@ -190,7 +190,7 @@ proxy-providers:
     #url: https://v1.mk/ACrtiMR
     url: https://v1.mk/JuY0UJB
     interval: 172000
-    exclude-filter: (?i)域名-0[13579]|域名-1[13579]|域名-2[13579]|域名-3[13579]|域名-4[13579]|移动-0[13579]|电信-0[13579]|联通-0[13579]
+    exclude-filter: (?i)0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04
     health-check:
       enable: false
       interval: 3500
@@ -468,7 +468,7 @@ proxy-groups:
     max-failed-times: 3
     lazy: true
     include-all-providers: true
-    exclude-filter: (?i)🇻🇳|越|🇰🇷|韩|印|sgp|\[ss|socks|trojan|vmess|hyst|anytls|cloud|none|ikuuu|->|relay|🇨🇳|中国|cn|china|其他|未知|重置|更新|下次|刷新|机场|剩余|电报|期|页|官网|交流|群组|账号|无法|域名|移动|电信|联通
+    exclude-filter: (?i)\[ss|socks|trojan|vmess|hyst|anytls|cloud|none|ikuuu|->|relay|🇨🇳|中国|cn|china|其他|未知|重置|更新|下次|刷新|机场|剩余|电报|期|页|官网|交流|群组|账号|无法|域名|移动|电信|联通
   - name: 谷歌服务
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -487,7 +487,7 @@ proxy-groups:
     lazy: true
     include-all-providers: true
     filter: (?i)🇺🇸|美国|🇸🇬|新加坡|🇫🇷|法国|🇳🇱|荷兰|nl|域名|移动|电信|联通
-    exclude-filter: (?i)🇭🇰|🇨🇳|\[ss|socks|trojan|vmess|hyst|anytls|00|sgp|美国 98|美国 8[239]|us 0[358]|域名-0[13579]|域名-1[13579]|域名-2[13579]|域名-3[13579]|域名-4[13579]|移动-0[13579]|电信-0[13579]|联通-0[13579]
+    exclude-filter: (?i)🇭🇰|🇨🇳|\[ss|socks|trojan|vmess|hyst|anytls|美国 98|美国 8[239]|us 0[358]
   - name: 测试IP
     type: select
     proxies:
