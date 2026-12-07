@@ -161,7 +161,7 @@ proxy-providers:
     type: http
     url: https://s.imgki.com/O6tvOB9
     interval: 86428
-    exclude-filter: (?i)\[ss|socks|trojan|vmess|英国|加拿大|意大利|阿尔|牙|克|瑞|爱|利|希腊|卢森堡|越|韩|印
+    exclude-filter: (?i)\[ss|socks|trojan|vmess|英国|加拿大|意大利|阿尔|牙|克|瑞|爱|利|希腊|卢森堡|越|韩|印|美国 98|美国 8[239]
     health-check:
       enable: false
       interval: 3625
@@ -487,7 +487,7 @@ proxy-groups:
     lazy: true
     include-all-providers: true
     filter: (?i)🇺🇸|美国|🇸🇬|新加坡|🇫🇷|法国|🇳🇱|荷兰|nl|域名|移动|电信|联通
-    exclude-filter: (?i)🇭🇰|🇨🇳|\[ss|socks|trojan|vmess|hyst|anytls|美国 98|美国 8[239]|us 0[358]
+    exclude-filter: (?i)🇭🇰|🇨🇳|\[ss|socks|trojan|vmess|hyst|anytls
   - name: 测试IP
     type: select
     proxies:
