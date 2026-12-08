@@ -47,14 +47,23 @@ dns:
     '*.google.cn': google.com
 
   nameserver-policy:
-    "+.youtube.com":
-      - 8.8.8.8
-      - https://dns.google/dns-query
     "+.google.com":
-      - 8.8.8.8
+      - https://dns.google/dns-query
+    "+.youtube.com":
+      - https://dns.google/dns-query
+    "+.googlevideo.com":
+      - https://dns.google/dns-query
+    "+.gvt1.com":
+      - https://dns.google/dns-query
+    "+.gvt2.com":
+      - https://dns.google/dns-query
+    "+.gvt3.com":
+      - https://dns.google/dns-query
+    "+.ytimg.com":
       - https://dns.google/dns-query
     "+.googleapis.com":
-      - 8.8.8.8
+      - https://dns.google/dns-query
+    "+.googleusercontent.com":
       - https://dns.google/dns-query
     "geosite:cn,private":
       - 223.5.5.5
@@ -111,17 +120,18 @@ sniffer:
     - 'Mijia Cloud'
 
 
-
-
 proxy-providers:
   MyClaudeX3:
     type: http
-    url: https://v1.mk/ACrtiMR
+    #url: https://v1.mk/ACrtiMR
+    url: https://v1.mk/JuY0UJB
     interval: 172000
+    exclude-filter: (?i)🇭🇰|🇨🇳|0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04|sin-04|域名-0[48]|域名-1[8]
     health-check:
       enable: false
-      interval: 3825
-      url: https://www.gstatic.com/generate_204
+      interval: 3500
+      timeout: 6000
+      url: http://www.gstatic.com/generate_204
 
 proxy-groups:
   - name: 节点选择
@@ -131,7 +141,7 @@ proxy-groups:
     include-all-providers: true
   - name: 自动选优
     type: url-test
-    url: https://www.gstatic.com/generate_204
+    url: http://www.gstatic.com/generate_204
     interval: 1500
     timeout: 5000
     tolerance: 600
