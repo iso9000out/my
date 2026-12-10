@@ -119,7 +119,7 @@ flickr.com##[id^="yui_3_18_1_1_"][id$="_2688"]
 flickr.com###gn-wrap > div.nav.small-logo.new-logo:nth-child(2) > ul.top-nav > li.gn-menu-parent.toplink.ActiveButt.open:last-child
 flickr.com##.gn-menu-parent, .toplink, .ActiveButt, .open
 outlook.live.com##.GssDD
-outlook.live.com##.Ogt7j】
+outlook.live.com##.Ogt7j
 xvideos.com##[class^="ntv"]
 xvideos.com##.thumb-ad, .thumb-nat-ad, .thumb-nat-exo-ad
 xvideos.com##div[id]:not([id=""]):style(data-ad)
@@ -156,7 +156,6 @@ cleanip.io##.reco-card
 cleanip.io##.footer-watermark-wrap
 ping0.cc##.xfeles
 xvideos.com###full-video-link-btn
-outlook.live.com##.Ogt7j
 baidu.com###bottom_layer
 ping0.cc###adkright
 baidu.com###s-top-left > div.s-top-tabs:first-child > a.mnav.c-font-normal.c-color-t:nth-child(2)
