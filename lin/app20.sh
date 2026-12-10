@@ -157,45 +157,6 @@ proxy-providers:
 #      interval: 3615
 #      timeout: 6000
 #      url: http://www.gstatic.com/generate_204
-  ssrsub-Git:
-    type: http
-    url: https://s.imgki.com/O6tvOB9
-    interval: 86428
-    exclude-filter: (?i)\[ss|socks|trojan|vmess|英国|加拿大|意大利|阿尔|牙|克|瑞|爱|利|希腊|卢森堡|越|韩|印
-    health-check:
-      enable: false
-      interval: 3625
-      timeout: 6000
-      url: http://www.gstatic.com/generate_204
-  own-Git:
-    type: http
-    url: https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/test/own
-    interval: 172800
-    health-check:
-      enable: false
-      interval: 3630
-      timeout: 6000
-      url: http://www.gstatic.com/generate_204
-  own-Neo:
-    type: http
-    url: https://iso9000out.neocities.org/lin/own
-    interval: 342800
-    health-check:
-      enable: false
-      interval: 3635
-      timeout: 6000
-      url: http://www.gstatic.com/generate_204
-  MyClaudeX3:
-    type: http
-    #url: https://v1.mk/ACrtiMR
-    url: https://v1.mk/JuY0UJB
-    interval: 172000
-    exclude-filter: (?i)0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04|sin-04|域名-0[48]|域名-1[8]
-    health-check:
-      enable: false
-      interval: 3500
-      timeout: 6000
-      url: http://www.gstatic.com/generate_204
 #救火再开启  Vanic24-9PB-Git:
 #    type: http
 #    url: https://s.imgki.com/BgsOOzm
@@ -445,6 +406,45 @@ proxy-providers:
 #      enable: false
 #      interval: 3755
 #      url: http://www.gstatic.com/generate_204
+  ssrsub-Git:
+    type: http
+    url: https://s.imgki.com/O6tvOB9
+    interval: 86428
+    exclude-filter: (?i)\[ss|socks|trojan|vmess|英国|加拿大|意大利|阿尔|牙|克|瑞|爱|利|希腊|卢森堡|越|韩|印
+    health-check:
+      enable: false
+      interval: 3625
+      timeout: 6000
+      url: http://www.gstatic.com/generate_204
+  own-Git:
+    type: http
+    url: https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/test/own
+    interval: 172800
+    health-check:
+      enable: false
+      interval: 3630
+      timeout: 6000
+      url: http://www.gstatic.com/generate_204
+  own-Neo:
+    type: http
+    url: https://iso9000out.neocities.org/lin/own
+    interval: 342800
+    health-check:
+      enable: false
+      interval: 3635
+      timeout: 6000
+      url: http://www.gstatic.com/generate_204
+  MyClaudeX3:
+    type: http
+    #url: https://v1.mk/ACrtiMR
+    url: https://v1.mk/JuY0UJB
+    interval: 172000
+    exclude-filter: (?i)0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04|sin-04|域名-0[48]|域名-1[8]
+    health-check:
+      enable: false
+      interval: 3500
+      timeout: 6000
+      url: http://www.gstatic.com/generate_204
 
 
 #错误｜
