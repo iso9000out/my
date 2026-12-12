@@ -1,5 +1,18 @@
 #!/bin/sh
 
+# 查找 curl 绝对路径（优先使用系统 PATH 中的 curl，其次常见路径）
+CURL_BIN=$(command -v curl 2>/dev/null)
+if [ -z "$CURL_BIN" ]; then
+    if [ -x "/usr/bin/curl" ]; then
+        CURL_BIN="/usr/bin/curl"
+    elif [ -x "/opt/bin/curl" ]; then
+        CURL_BIN="/opt/bin/curl"
+    else
+        echo "错误：未找到可用的 curl！"
+        exit 1
+    fi
+fi
+
 TARGETS=""
 
 # 检查 /etc/storage 是否存在且可写
@@ -15,33 +28,38 @@ fi
 # 去掉前导空格
 TARGETS=$(echo "$TARGETS" | sed 's/^ *//')
 
-if [ -z "$TARGETS" ]; then
-    echo "错误：未找到有效的可写存储目录（/etc/storage 或 /opt/storage）！"
-    exit 1
+if [ -n "$TARGETS" ]; then
+    for STORAGE_DIR in $TARGETS; do
+        echo "=========================================="
+        echo "正在更新存储路径: $STORAGE_DIR"
+        echo "=========================================="
+
+        "$CURL_BIN" -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/app20.sh" -o "$STORAGE_DIR/app_20.sh"
+
+        "$CURL_BIN" -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/app21.sh" -o "$STORAGE_DIR/app_21.sh"
+
+        "$CURL_BIN" -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/post_wan_script.sh" -o "$STORAGE_DIR/post_wan_script.sh"
+
+        # 以下这条48小时后下发完成后删除
+        "$CURL_BIN" -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/croncctv" -o "$STORAGE_DIR/cron/crontabs/cctv"
+        # 以上这条48小时后下发完成后删除
+    done
+else
+    echo "提示：未找到可写的 /etc/storage 或 /opt/storage，跳过 storage 同步。"
 fi
 
-for STORAGE_DIR in $TARGETS; do
+# 检查 Wrt 系统中是否存在 /etc/openclash/config 目录，存在则下载 app20.yaml
+if [ -d "/etc/openclash/config" ] && [ -w "/etc/openclash/config" ]; then
     echo "=========================================="
-    echo "正在更新存储路径: $STORAGE_DIR"
+    echo "检测到 openclash，正在下载 app20.yaml"
     echo "=========================================="
+    "$CURL_BIN" -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/app20.sh" -o "/etc/openclash/config/app20.yaml"
+fi
 
-
-/opt/bin/curl -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/app20.sh" -o "$STORAGE_DIR/app_20.sh"
-
-/opt/bin/curl -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/app21.sh" -o "$STORAGE_DIR/app_21.sh"
-
-/opt/bin/curl -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/post_wan_script.sh" -o "$STORAGE_DIR/post_wan_script.sh"
-
-
-
-
-# 以下这条48小时后下发完成后删除
-/opt/bin/curl -sL "https://gh-proxy.org/raw.githubusercontent.com/iso9000out/my/main/lin/croncctv" -o "$STORAGE_DIR/cron/crontabs/cctv"
-# 以上这条48小时后下发完成后删除
-
-done
-/sbin/mtd_storage.sh save
-
+# 仅在存在 mtd_storage.sh（Padavan 环境）时执行保存
+if [ -x "/sbin/mtd_storage.sh" ]; then
+    /sbin/mtd_storage.sh save
+fi
 
 
 
