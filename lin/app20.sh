@@ -410,7 +410,7 @@ proxy-providers:
     type: http
     url: https://s.imgki.com/O6tvOB9
     interval: 86428
-    exclude-filter: (?i)\[ss|socks|trojan|vmess|英国|加拿大|意大利|阿尔|牙|克|瑞|爱|利|希腊|卢森堡|越|韩|印
+    exclude-filter: (?i)\[ss|socks|trojan|vmess|英国|加拿大|意大利|阿尔|牙|克|瑞|爱|利|希腊|卢森堡|越|韩|印|🇭🇰
     health-check:
       enable: false
       interval: 3625
