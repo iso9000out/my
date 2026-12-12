@@ -153,7 +153,6 @@ proxy-groups:
     proxies:
       - 全局直连
       - 节点选择
-      - 谷歌服务
   - name: 谷歌服务
     type: select
     proxies:
