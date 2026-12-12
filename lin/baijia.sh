@@ -148,6 +148,12 @@ proxy-groups:
     max-failed-times: 3
     lazy: true
     include-all-providers: true
+  - name: 测试IP
+    type: select
+    proxies:
+      - 全局直连
+      - 节点选择
+      - 谷歌服务
   - name: 谷歌服务
     type: select
     proxies:
@@ -390,8 +396,8 @@ rules:
   - RULE-SET,Gemini,节点选择
   - RULE-SET,Claude,节点选择
   - RULE-SET,AI,节点选择
-  - RULE-SET,ChangeIP,节点选择
-  - RULE-SET,TestIP,节点选择
+  - RULE-SET,ChangeIP,测试IP
+  - RULE-SET,TestIP,测试IP
   - RULE-SET,LocalAreaNetwork,全局直连
   - RULE-SET,SteamCN,全局直连
   - RULE-SET,GoogleCN,全局直连
