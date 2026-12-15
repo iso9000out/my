@@ -12,8 +12,6 @@ DOMAIN-SUFFIX,googleapis.com
 
 DOMAIN-SUFFIX,grok.com
 DOMAIN-KEYWORD,grokipedia
-DOMAIN-SUFFIX,groq.com
-DOMAIN-SUFFIX,console.groq.com
 DOMAIN-KEYWORD,groq
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,muse.ai
