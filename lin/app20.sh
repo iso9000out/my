@@ -50,6 +50,12 @@ dns:
     "+.google.com":
       - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+    "+.claude.com":
+      - https://dns.google/dns-query
+      - https://dns.adguard-dns.com/dns-query
+    "+.claude.ai":
+      - https://dns.google/dns-query
+      - https://dns.adguard-dns.com/dns-query
     "+.youtube.com":
       - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
@@ -449,7 +455,7 @@ proxy-providers:
     #url: https://v1.mk/ACrtiMR
     url: https://v1.mk/JuY0UJB
     interval: 172000
-    exclude-filter: (?i)0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04|sin-0[24]|sin-1[0]|sjc-0[2]|域名-0[48]|域名-1[48]
+    exclude-filter: (?i)0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04|sin-0[24]|sin-1[0]|sjc-0[2]|域名-0[48]|域名-1[048]
     health-check:
       enable: false
       interval: 3500
