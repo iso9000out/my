@@ -48,46 +48,46 @@ dns:
 
   nameserver-policy:
     "+.google.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.claude.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.claude.ai":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.youtube.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.googlevideo.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.gvt1.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.gvt2.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.gvt3.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.ytimg.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.googleapis.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "+.googleusercontent.com":
-      - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+      - https://dns.google/dns-query
     "geosite:cn,private":
       - 223.5.5.5
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
 
   fallback:
-    - https://dns.google/dns-query
     - https://dns.adguard-dns.com/dns-query
+    - https://dns.google/dns-query
 
   fallback-filter:
     geoip: true
