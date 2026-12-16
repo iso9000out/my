@@ -1,4 +1,5 @@
 #直连白名单
 
+DOMAIN-SUFFIX,dns.google
 DOMAIN-KEYWORD,mycd
 DOMAIN-KEYWORD,paypal
