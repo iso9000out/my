@@ -108,7 +108,7 @@ DOMAIN-KEYWORD,greasyfork
 
 # 内容：TikTok
 
-USER-AGENT,TikTok*
+#USER-AGENT,TikTok*
 DOMAIN-KEYWORD,tiktokcdn
 DOMAIN-KEYWORD,tiktokcdn-us
 DOMAIN-SUFFIX,capcut.com
