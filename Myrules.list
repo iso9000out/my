@@ -108,7 +108,6 @@ DOMAIN-KEYWORD,greasyfork
 
 # 内容：TikTok
 
-#USER-AGENT,TikTok*
 DOMAIN-KEYWORD,tiktokcdn
 DOMAIN-KEYWORD,tiktokcdn-us
 DOMAIN-SUFFIX,capcut.com
@@ -129,4 +128,5 @@ DOMAIN-SUFFIX,tiktokd.net
 DOMAIN-SUFFIX,tiktokd.org
 DOMAIN-SUFFIX,business-api.tiktok.com
 DOMAIN-SUFFIX,us.tiktok.com
+#USER-AGENT,TikTok*
 
