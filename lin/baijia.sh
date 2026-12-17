@@ -80,10 +80,10 @@ dns:
     "+.googleusercontent.com":
       - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
-    "geosite:cn,private":
-      - 223.5.5.5
-      - https://dns.alidns.com/dns-query
-      - https://doh.pub/dns-query
+#    "geosite:cn,private":
+#      - 223.5.5.5
+#      - https://dns.alidns.com/dns-query
+#      - https://doh.pub/dns-query
 
   fallback:
     - https://dns.google/dns-query
@@ -92,8 +92,8 @@ dns:
   fallback-filter:
     geoip: true
     geoip-code: CN
-    geosite:
-      - gfw
+#    geosite:
+#      - gfw
 
     ipcidr:
       - 240.0.0.0/4
