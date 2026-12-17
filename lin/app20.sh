@@ -19,6 +19,16 @@ skip-auth-prefixes:
   - 0.0.0.0/0
   - ::/0
 
+geodata-mode: true
+geo-auto-update: true
+geo-update-interval: 240
+
+geox-url:
+  geoip: "https://gh-proxy.org/github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat"
+  geosite: "https://gh-proxy.org/github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat"
+  mmdb: "https://gh-proxy.org/github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb"
+
+
 dns:
   enable: true
   ipv6: true
@@ -762,6 +772,7 @@ rules:
   - RULE-SET,GoogleCN,全局直连
   - RULE-SET,ChinaDomain,全局直连
   - GEOSITE,cn,全局直连
+  - GEOSITE,geolocation-cn,全局直连
   - RULE-SET,ChinaCompanyIp,全局直连,no-resolve
   - RULE-SET,Applications,全局直连
   - GEOIP,CN,全局直连,no-resolve
