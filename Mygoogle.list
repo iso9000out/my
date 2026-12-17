@@ -1,5 +1,5 @@
 DOMAIN-SUFFIX,dns.google
-
+DOMAIN-SUFFIX,agnss.goog
 IP-CIDR,160.79.104.10/32,DIRECT,no-resolve
 
 DOMAIN-SUFFIX,google.com
