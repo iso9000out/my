@@ -738,29 +738,31 @@ rule-providers:
 
 rules:
 
+  - GEOIP,LAN,全局直连,no-resolve
+  - RULE-SET,LocalAreaNetwork,全局直连,no-resolve
   - RULE-SET,Mygoogle,谷歌服务
   - RULE-SET,Myrulesbai,全局直连
   - RULE-SET,Myrules,节点选择
+  - RULE-SET,ChangeIP,测试IP
+  - RULE-SET,TestIP,测试IP
+  - RULE-SET,BanAD,广告过滤
+  - RULE-SET,BanProgramAD,广告过滤
+  - GEOSITE,category-ads-all,广告过滤
   - RULE-SET,OpenAi,谷歌服务
   - RULE-SET,Gemini,谷歌服务
   - RULE-SET,Claude,谷歌服务
   - RULE-SET,AI,谷歌服务
-  - RULE-SET,ChangeIP,测试IP
-  - RULE-SET,TestIP,测试IP
-  - RULE-SET,LocalAreaNetwork,全局直连
-  - RULE-SET,SteamCN,全局直连
-  - RULE-SET,GoogleCN,全局直连
-  - RULE-SET,ChinaDomain,全局直连
-  - RULE-SET,ChinaCompanyIp,全局直连
+  - RULE-SET,Apple,苹果服务
+  - RULE-SET,Microsoft,微软服务
   - RULE-SET,ProxyMedia,节点选择
   - RULE-SET,ProxyGFWlist,节点选择
 #  - RULE-SET,ProxyLite,节点选择
   - RULE-SET,Telegram,节点选择
-  - RULE-SET,Apple,苹果服务
-  - RULE-SET,Microsoft,微软服务
+  - RULE-SET,SteamCN,全局直连
+  - RULE-SET,GoogleCN,全局直连
+  - RULE-SET,ChinaDomain,全局直连
+  - GEOSITE,cn,全局直连
+  - RULE-SET,ChinaCompanyIp,全局直连,no-resolve
   - RULE-SET,Applications,全局直连
-  - RULE-SET,BanAD,广告过滤
-  - RULE-SET,BanProgramAD,广告过滤
-  - GEOIP,LAN,全局直连,no-resolve
   - GEOIP,CN,全局直连,no-resolve
   - MATCH,漏网之鱼
