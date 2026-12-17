@@ -748,7 +748,7 @@ rules:
   - RULE-SET,TestIP,测试IP
   - RULE-SET,BanAD,广告过滤
   - RULE-SET,BanProgramAD,广告过滤
-#  - GEOSITE,category-ads-all,广告过滤
+  - GEOSITE,category-ads-all,广告过滤
   - RULE-SET,OpenAi,谷歌服务
   - RULE-SET,Gemini,谷歌服务
   - RULE-SET,Claude,谷歌服务
@@ -762,8 +762,8 @@ rules:
   - RULE-SET,SteamCN,全局直连
   - RULE-SET,GoogleCN,全局直连
   - RULE-SET,ChinaDomain,全局直连
-#  - GEOSITE,cn,全局直连
-#  - GEOSITE,geolocation-cn,全局直连
+  - GEOSITE,cn,全局直连
+  - GEOSITE,geolocation-cn,全局直连
   - RULE-SET,ChinaCompanyIp,全局直连,no-resolve
   - RULE-SET,Applications,全局直连
   - GEOIP,CN,全局直连,no-resolve
