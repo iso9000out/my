@@ -19,15 +19,6 @@ skip-auth-prefixes:
   - 0.0.0.0/0
   - ::/0
 
-geodata-mode: true
-geo-auto-update: true
-geo-update-interval: 240
-
-geox-url:
-  geoip: "https://gh-proxy.org/github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat"
-  geosite: "https://gh-proxy.org/github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat"
-  mmdb: "https://gh-proxy.org/github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb"
-
 
 dns:
   enable: true
