@@ -741,6 +741,7 @@ rules:
 
   - GEOIP,LAN,全局直连,no-resolve
   - RULE-SET,LocalAreaNetwork,全局直连,no-resolve
+  - RULE-SET,GoogleCN,全局直连
   - RULE-SET,Mygoogle,谷歌服务
   - RULE-SET,Myrulesbai,全局直连
   - RULE-SET,Myrules,节点选择
@@ -760,7 +761,6 @@ rules:
 #  - RULE-SET,ProxyLite,节点选择
   - RULE-SET,Telegram,节点选择
   - RULE-SET,SteamCN,全局直连
-  - RULE-SET,GoogleCN,全局直连
   - RULE-SET,ChinaDomain,全局直连
 #  - GEOSITE,cn,全局直连
 #  - GEOSITE,geolocation-cn,全局直连
