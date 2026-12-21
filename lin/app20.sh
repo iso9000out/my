@@ -741,9 +741,9 @@ rules:
 
   - GEOIP,LAN,全局直连,no-resolve
   - RULE-SET,LocalAreaNetwork,全局直连,no-resolve
+  - RULE-SET,Myrulesbai,全局直连
   - RULE-SET,GoogleCN,全局直连
   - RULE-SET,Mygoogle,谷歌服务
-  - RULE-SET,Myrulesbai,全局直连
   - RULE-SET,Myrules,节点选择
   - RULE-SET,ChangeIP,测试IP
   - RULE-SET,TestIP,测试IP
