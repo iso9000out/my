@@ -142,7 +142,7 @@ proxy-providers:
     #url: https://v1.mk/ACrtiMR
     url: https://v1.mk/JuY0UJB
     interval: 172000
-    exclude-filter: (?i)0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04|sin-0[24]|域名-0[48]|域名-1[8]
+    exclude-filter: (?i)0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04|sin-0[24]|sin-1[0]|sjc-0[2]|域名-0[468]|域名-1[0248]|🇭🇰|🇨🇳
     health-check:
       enable: false
       interval: 3500
@@ -158,8 +158,8 @@ proxy-groups:
   - name: 自动选优
     type: url-test
     url: http://www.gstatic.com/generate_204
-    interval: 1500
-    timeout: 5000
+    interval: 600
+    timeout: 3000
     tolerance: 600
     max-failed-times: 3
     lazy: true
@@ -404,29 +404,32 @@ rule-providers:
 
 rules:
 
+  - GEOIP,LAN,全局直连,no-resolve
+  - RULE-SET,LocalAreaNetwork,全局直连,no-resolve
+  - RULE-SET,GoogleCN,全局直连
   - RULE-SET,Mygoogle,节点选择
   - RULE-SET,Myrulesbai,全局直连
   - RULE-SET,Myrules,节点选择
+  - RULE-SET,ChangeIP,测试IP
+  - RULE-SET,TestIP,测试IP
+  - RULE-SET,BanAD,广告过滤
+  - RULE-SET,BanProgramAD,广告过滤
+#  - GEOSITE,category-ads-all,广告过滤
   - RULE-SET,OpenAi,节点选择
   - RULE-SET,Gemini,节点选择
   - RULE-SET,Claude,节点选择
   - RULE-SET,AI,节点选择
-  - RULE-SET,ChangeIP,测试IP
-  - RULE-SET,TestIP,测试IP
-  - RULE-SET,LocalAreaNetwork,全局直连
-  - RULE-SET,SteamCN,全局直连
-  - RULE-SET,GoogleCN,全局直连
-  - RULE-SET,ChinaDomain,全局直连
-  - RULE-SET,ChinaCompanyIp,全局直连
+  - RULE-SET,Apple,苹果服务
+  - RULE-SET,Microsoft,微软服务
   - RULE-SET,ProxyMedia,节点选择
   - RULE-SET,ProxyGFWlist,节点选择
 #  - RULE-SET,ProxyLite,节点选择
   - RULE-SET,Telegram,节点选择
-  - RULE-SET,Apple,苹果服务
-  - RULE-SET,Microsoft,微软服务
+  - RULE-SET,SteamCN,全局直连
+  - RULE-SET,ChinaDomain,全局直连
+#  - GEOSITE,cn,全局直连
+#  - GEOSITE,geolocation-cn,全局直连
+  - RULE-SET,ChinaCompanyIp,全局直连,no-resolve
   - RULE-SET,Applications,全局直连
-  - RULE-SET,BanAD,广告过滤
-  - RULE-SET,BanProgramAD,广告过滤
-  - GEOIP,LAN,全局直连,no-resolve
   - GEOIP,CN,全局直连,no-resolve
   - MATCH,漏网之鱼
