@@ -142,7 +142,7 @@ proxy-providers:
     #url: https://v1.mk/ACrtiMR
     url: https://v1.mk/JuY0UJB
     interval: 172000
-    exclude-filter: (?i)0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04|sin-0[24]|sin-1[0]|sjc-0[2]|域名-0[468]|域名-1[0248]|🇭🇰|🇨🇳
+    exclude-filter: (?i)0[13579]|1[13579]|2[13579]|3[13579]|4[13579]|sea-02|lax-04|sin-0[24]|sin-1[0]|sjc-0[2]|fra-0[2]|域名-0[468]|域名-1[0248]|🇭🇰|🇨🇳
     health-check:
       enable: false
       interval: 3500
@@ -169,6 +169,7 @@ proxy-groups:
     proxies:
       - 全局直连
       - 节点选择
+      - 自动选优
   - name: 谷歌服务
     type: select
     proxies:
