@@ -138,13 +138,13 @@ sniffer:
 
 
 proxy-providers:
-#停用优先恢复  ShaoyouVIPx2-Git:
+#停用优先恢复  Snakem982-Git:
 #    type: http
-#    url: https://s.imgki.com/FavDsTK
-#    interval: 86407
+#    url: https://s.imgki.com/EPUIxlN
+#    interval: 86400
 #    health-check:
 #      enable: false
-#      interval: 3605
+#      interval: 3600
 #      timeout: 6000
 #      url: http://www.gstatic.com/generate_204
 #停用优先恢复  Anaer-Git:
@@ -414,11 +414,11 @@ proxy-providers:
 #      enable: false
 #      interval: 3755
 #      url: http://www.gstatic.com/generate_204
-  Snakem982-Git:
+  ShaoyouVIPx1-Git:
     type: http
-    url: https://s.imgki.com/EPUIxlN
+#    url: https://s.imgki.com/FavDsTK
+    url: https://s.imgki.com/mhNo1IQ
     interval: 86407
-#    exclude-filter: (?i)vmess|ss
     health-check:
       enable: false
       interval: 3620
