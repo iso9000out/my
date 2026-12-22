@@ -138,15 +138,6 @@ sniffer:
 
 
 proxy-providers:
-#停用优先恢复  Snakem982-Git:
-#    type: http
-#    url: https://s.imgki.com/EPUIxlN
-#    interval: 86400
-#    health-check:
-#      enable: false
-#      interval: 3600
-#      timeout: 6000
-#      url: http://www.gstatic.com/generate_204
 #停用优先恢复  Anaer-Git:
 #    type: http
 #    url: https://s.imgki.com/2LobkRg
@@ -414,11 +405,20 @@ proxy-providers:
 #      enable: false
 #      interval: 3755
 #      url: http://www.gstatic.com/generate_204
+  Snakem982-Git:
+    type: http
+    url: https://s.imgki.com/EPUIxlN
+    interval: 86414
+    health-check:
+      enable: false
+      interval: 3615
+      timeout: 6000
+      url: http://www.gstatic.com/generate_204
   ShaoyouVIPx1-Git:
     type: http
 #    url: https://s.imgki.com/FavDsTK
     url: https://s.imgki.com/mhNo1IQ
-    interval: 86407
+    interval: 86421
     health-check:
       enable: false
       interval: 3620
@@ -504,7 +504,7 @@ proxy-groups:
     max-failed-times: 3
     lazy: true
     include-all-providers: true
-    filter: (?i)🇺🇸|美国|us|🇸🇬|新加坡|sg|🇫🇷|法国|🇳🇱|荷兰|nl|de|域名|移动|电信|联通
+    filter: (?i)🇺🇸|美国|us|🇸🇬|新加坡|sg|🇫🇷|法国|fr|🇳🇱|荷兰|nl|de|域名|移动|电信|联通
     exclude-filter: (?i)🇭🇰|🇨🇳|\[ss|socks|trojan|vmess|hyst|anytls|美国 98|美国 8[239]|法国 0[34]
   - name: 测试IP
     type: select
