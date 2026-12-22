@@ -504,7 +504,7 @@ proxy-groups:
     max-failed-times: 3
     lazy: true
     include-all-providers: true
-    filter: (?i)🇺🇸|美国|🇸🇬|新加坡|🇫🇷|法国|🇳🇱|荷兰|nl|域名|移动|电信|联通
+    filter: (?i)🇺🇸|美国|us|🇸🇬|新加坡|sg|🇫🇷|法国|🇳🇱|荷兰|nl|de|域名|移动|电信|联通
     exclude-filter: (?i)🇭🇰|🇨🇳|\[ss|socks|trojan|vmess|hyst|anytls|美国 98|美国 8[239]|法国 0[34]
   - name: 测试IP
     type: select
