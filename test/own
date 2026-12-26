@@ -2,7 +2,7 @@ proxies:
 
 # My US
 
-  - {name: "WG-IPv6-Out", type: wireguard, server: 148.59.165.6, port: 22240, private-key: "6LQ4ILhyJH/GW87NzM1DfKT8DCurcGNlu+VAzhvRxUA=", public-key: "gs+IgtFa2EM3WjiqvB+WuCTghdfehCuzThZOqauSe1Y=", ipv6: "2a11:6c7:f09:888::2", udp: true, remote-dns-resolve: true, persistent-keepalive: 15}
+  - {name: "WG-IPv6-Out", type: wireguard, server: 148.59.165.6, port: 22240, mtu: 1280, private-key: "6LQ4ILhyJH/GW87NzM1DfKT8DCurcGNlu+VAzhvRxUA=", public-key: "gs+IgtFa2EM3WjiqvB+WuCTghdfehCuzThZOqauSe1Y=", ipv6: "2a11:6c7:f09:888::2", udp: true, remote-dns-resolve: true, persistent-keepalive: 15}
   - {name: "🇺🇸 美利坚 03", server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true, tfo: false}
   - {name: "🇺🇸 美利坚 22", server: www.shopify.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true, tfo: false}
   - {name: "🇺🇸 美利坚 25", server: www.shopify.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true, tfo: false}
