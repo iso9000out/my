@@ -418,10 +418,10 @@ proxy-providers:
       interval: 3615
       timeout: 6000
       url: https://www.gstatic.com/generate_204
-  ShaoyouVIPx1-Git:
+  ShaoyouVIPx2-Git:
     type: http
-#    url: https://s.imgki.com/FavDsTK
-    url: https://s.imgki.com/mhNo1IQ
+    url: https://s.imgki.com/FavDsTK
+#    url: https://s.imgki.com/mhNo1IQ
     interval: 86421
     health-check:
       enable: false
