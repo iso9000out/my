@@ -138,24 +138,6 @@ sniffer:
 
 
 proxy-providers:
-#停用优先恢复  Anaer-Git:
-#    type: http
-#    url: https://s.imgki.com/2LobkRg
-#    interval: 86414
-#    health-check:
-#      enable: false
-#      interval: 3610
-#      timeout: 6000
-#      url: https://www.gstatic.com/generate_204
-#停用优先恢复  ZhuhaiUK-Git:
-#    type: http
-#    url: https://s.imgki.com/SiR9aNj
-#    interval: 86421
-#    health-check:
-#      enable: false
-#      interval: 3615
-#      timeout: 6000
-#      url: https://www.gstatic.com/generate_204
 #救火再开启  Vanic24-9PB-Git:
 #    type: http
 #    url: https://s.imgki.com/BgsOOzm
@@ -405,6 +387,24 @@ proxy-providers:
 #      enable: false
 #      interval: 3755
 #      url: https://www.gstatic.com/generate_204
+  Anaer-Git:
+    type: http
+    url: https://s.imgki.com/2LobkRg
+    interval: 86401
+    health-check:
+      enable: false
+      interval: 3605
+      timeout: 6000
+      url: https://www.gstatic.com/generate_204
+  ZhuhaiUK-Git:
+    type: http
+    url: https://s.imgki.com/SiR9aNj
+    interval: 86407
+    health-check:
+      enable: false
+      interval: 3610
+      timeout: 6000
+      url: https://www.gstatic.com/generate_204
   Snakem982-Git:
     type: http
     url: https://s.imgki.com/EPUIxlN
@@ -505,7 +505,7 @@ proxy-groups:
     lazy: true
     include-all-providers: true
     filter: (?i)🇺🇸|美国|us|🇸🇬|新加坡|sg|🇫🇷|法国|fr|🇳🇱|荷兰|nl|🇩🇪|德国|de|域名|移动|电信|联通
-    exclude-filter: (?i)🇭🇰|🇨🇳|\[ss|socks|trojan|vmess
+    exclude-filter: (?i)🇭🇰|🇨🇳|\[ss|socks|trojan|vmess|法国 06|
   - name: 测试IP
     type: select
     proxies:
