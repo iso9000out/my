@@ -5,5 +5,15 @@ proxies:
   - {name: "WG-Dual-22241", type: wireguard, server: 148.59.165.6, port: 22241, private-key: "eE50TwDb/Did8kQTSU8PWxu+pFzryGgVyh02VvNk2EQ=", public-key: "nz050NU/FXDgFgFWn+58zrCaKFIKyawTYqYk0Y1N+hA=", ip: "100.64.214.174", ipv6: "2a11:6c7:f10:5f::2", udp: true, remote-dns-resolve: true, persistent-keepalive: 15}
   - {name: "WG-IPv6-Out", type: wireguard, server: 148.59.165.6, port: 22240, mtu: 1280, private-key: "6LQ4ILhyJH/GW87NzM1DfKT8DCurcGNlu+VAzhvRxUA=", public-key: "gs+IgtFa2EM3WjiqvB+WuCTghdfehCuzThZOqauSe1Y=", ipv6: "2a11:6c7:f09:888::2", udp: true, remote-dns-resolve: true, persistent-keepalive: 15}
 
+  - {name: US_2|172KB/s, server: 137.175.82.41, port: 25671, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11 Mbps, down: 55 Mbps, fast-open: false, protocol: udp, sni: bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: US_8|722KB/s, server: 204.202.24.20, port: 35678, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 100, down: 100, fast-open: false, sni: www.bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: US_9|370KB/s, server: 38.6.222.131, port: 11008, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11, down: 55, fast-open: false, sni: bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: US_10|532KB/s, server: 204.202.24.20, port: 35678, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 100, down: 100, fast-open: false, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: FR_3|235KB/s, server: 163.172.117.163, port: 36699, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11, down: 55, fast-open: false, protocol: udp, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: US_11|128KB/s, server: 137.175.82.42, port: 20022, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 20, down: 20, fast-open: false, sni: bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: US_12|159KB/s, server: 38.6.222.132, port: 11008, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11, down: 55, fast-open: false, sni: bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: FR_4|828KB/s, server: 62.210.124.132, port: 24667, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11, down: 55, fast-open: false, sni: bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: ❓Other_9|161KB/s, server: 137.175.82.41, port: 25673, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11 Mbps, down: 55 Mbps, fast-open: false, protocol: udp, sni: bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
+
 
 
