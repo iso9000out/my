@@ -1,4 +1,4 @@
-# date 2026-12-18
+# date 2026-12-27
 
 dns:
   enable: true
@@ -61,6 +61,9 @@ dns:
     "+.googleusercontent.com":
       - https://dns.google/dns-query
       - https://dns.adguard-dns.com/dns-query
+    "+.workers.dev":
+      - https://dns.google/dns-query
+      - https://dns.adguard-dns.com/dns-query
 #    "geosite:cn,private":
 #      - 223.5.5.5
 #      - https://dns.alidns.com/dns-query
@@ -92,7 +95,8 @@ dns:
       - '+.blogger.com'
       - '+.gmail.com'
       - '+.gvt1.com'
-      - "+.github.com"
+      - '+.github.com'
+      - '+.workers.dev'
 
 enhanced-mode: fake-ip
 fake-ip-filter:
