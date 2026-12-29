@@ -404,6 +404,7 @@ proxy-providers:
     type: http
     url: https://s.imgki.com/SiR9aNj
     interval: 86407
+    exclude-filter: (?i)hk
     health-check:
       enable: false
       interval: 3610
@@ -423,6 +424,7 @@ proxy-providers:
     url: https://s.imgki.com/FavDsTK
 #    url: https://s.imgki.com/mhNo1IQ
     interval: 86421
+    exclude-filter: (?i)jp
     health-check:
       enable: false
       interval: 3620
