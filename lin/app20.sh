@@ -449,15 +449,15 @@ proxy-providers:
       interval: 3630
       timeout: 6000
       url: https://www.gstatic.com/generate_204
-  own-Neo:
-    type: http
-    url: https://iso9000out.neocities.org/lin/own
-    interval: 342800
-    health-check:
-      enable: false
-      interval: 3635
-      timeout: 6000
-      url: https://www.gstatic.com/generate_204
+#  own-Neo:
+#    type: http
+#    url: https://iso9000out.neocities.org/lin/own
+#    interval: 342800
+#    health-check:
+#      enable: false
+#      interval: 3635
+#      timeout: 6000
+#      url: https://www.gstatic.com/generate_204
   MyClaudeX3:
     type: http
     #url: https://v1.mk/ACrtiMR
@@ -493,6 +493,16 @@ proxy-groups:
     lazy: true
     include-all-providers: true
     exclude-filter: (?i)\[ss|socks|trojan|vmess|🇨🇳|中国|cn|china|其他|未知|重置|更新|下次|刷新|机场|剩余|电报|期|页|官网|交流|群组|账号|无法|域名|移动|电信|联通
+    proxies:
+      - safe-02
+      - safe-04
+      - safe-06
+      - safe-08
+      - safe-10
+      - safe-12
+      - safe-14
+      - safe-16
+      - safe-18
   - name: 谷歌服务
     type: url-test
     url: https://www.gstatic.com/generate_204
@@ -566,6 +576,16 @@ proxy-groups:
       - 谷歌服务
 
 
+proxies:
+  - {name: safe-02, server: raspy-voice-6f45.iso9000out.workers.dev, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-04, server: cloudflare.182682.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-06, server: cf.0sm.com, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-08, server: cf.090227.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-10, server: cfip.1323123.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-12, server: cnamefuckxxs.yuchen.icu, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-14, server: cloudflare-ip.mofashi.ltd, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-16, server: cdn.tzpro.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-18, server: cf.877771.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
 
 
 
