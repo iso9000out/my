@@ -494,6 +494,8 @@ proxy-groups:
     include-all-providers: true
     exclude-filter: (?i)\[ss|socks|trojan|vmess|🇨🇳|中国|cn|china|其他|未知|重置|更新|下次|刷新|机场|剩余|电报|期|页|官网|交流|群组|账号|无法|域名|移动|电信|联通
     proxies:
+      - WG-Dual-22241
+      - WG-IPv6-Out
       - safe-02
       - safe-04
       - safe-06
@@ -577,6 +579,10 @@ proxy-groups:
 
 
 proxies:
+
+  - {name: "WG-Dual-22241", type: wireguard, server: 148.59.165.6, port: 22241, private-key: "eE50TwDb/Did8kQTSU8PWxu+pFzryGgVyh02VvNk2EQ=", public-key: "nz050NU/FXDgFgFWn+58zrCaKFIKyawTYqYk0Y1N+hA=", ip: "100.64.214.174", ipv6: "2a11:6c7:f10:5f::2", udp: true, remote-dns-resolve: true, persistent-keepalive: 15}
+  - {name: "WG-IPv6-Out", type: wireguard, server: 148.59.165.6, port: 22240, mtu: 1280, private-key: "6LQ4ILhyJH/GW87NzM1DfKT8DCurcGNlu+VAzhvRxUA=", public-key: "gs+IgtFa2EM3WjiqvB+WuCTghdfehCuzThZOqauSe1Y=", ipv6: "2a11:6c7:f09:888::2", udp: true, remote-dns-resolve: true, persistent-keepalive: 15}
+
   - {name: safe-02, server: raspy-voice-6f45.iso9000out.workers.dev, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
   - {name: safe-04, server: cloudflare.182682.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
   - {name: safe-06, server: cf.0sm.com, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
