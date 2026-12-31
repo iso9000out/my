@@ -520,7 +520,7 @@ proxy-groups:
     max-failed-times: 3
     lazy: true
     include-all-providers: true
-    filter: (?i)🇺🇸|美国|us|🇸🇬|新加坡|sg|🇫🇷|法国|fr|🇳🇱|荷兰|nl|🇩🇪|德国|de|域名|移动|电信|联通
+    filter: (?i)🇺🇸|美国|us|🇸🇬|新加坡|sg|🇫🇷|法国|fr|🇳🇱|荷兰|nl|🇩🇪|德国|de|域名|移动|电信|联通|wg
     exclude-filter: (?i)🇭🇰|🇨🇳|\[ss|socks|trojan|vmess|法国 06
   - name: 测试IP
     type: select
