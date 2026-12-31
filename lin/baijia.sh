@@ -1,4 +1,4 @@
-# 百家专用
+# 百家专用 2027-01-01
 
 port: 7890
 socks-port: 7891
@@ -168,6 +168,18 @@ proxy-groups:
     max-failed-times: 3
     lazy: true
     include-all-providers: true
+    proxies:
+      - WG-Dual-22241
+      - WG-IPv6-Out
+      - safe-02
+      - safe-04
+      - safe-06
+      - safe-08
+      - safe-10
+      - safe-12
+      - safe-14
+      - safe-16
+      - safe-18
   - name: 测试IP
     type: select
     proxies:
@@ -229,6 +241,21 @@ proxy-groups:
       - 自动选优
 
 
+
+proxies:
+
+  - {name: "WG-Dual-22241", type: wireguard, server: 148.59.165.6, port: 22241, private-key: "eE50TwDb/Did8kQTSU8PWxu+pFzryGgVyh02VvNk2EQ=", public-key: "nz050NU/FXDgFgFWn+58zrCaKFIKyawTYqYk0Y1N+hA=", ip: "100.64.214.174", ipv6: "2a11:6c7:f10:5f::2", udp: true, remote-dns-resolve: true, persistent-keepalive: 15}
+  - {name: "WG-IPv6-Out", type: wireguard, server: 148.59.165.6, port: 22240, mtu: 1280, private-key: "6LQ4ILhyJH/GW87NzM1DfKT8DCurcGNlu+VAzhvRxUA=", public-key: "gs+IgtFa2EM3WjiqvB+WuCTghdfehCuzThZOqauSe1Y=", ipv6: "2a11:6c7:f09:888::2", udp: true, remote-dns-resolve: true, persistent-keepalive: 15}
+
+  - {name: safe-02, server: raspy-voice-6f45.iso9000out.workers.dev, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-04, server: cloudflare.182682.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-06, server: cf.0sm.com, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-08, server: cf.090227.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-10, server: cfip.1323123.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-12, server: cnamefuckxxs.yuchen.icu, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-14, server: cloudflare-ip.mofashi.ltd, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-16, server: cdn.tzpro.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
+  - {name: safe-18, server: cf.877771.xyz, port: 80, type: vless, uuid: 277fa640-e8c7-4cc9-afe4-f1579c233b9a, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: raspy-voice-6f45.iso9000out.workers.dev}}, udp: true}
 
 
 
